@@ -1,0 +1,1 @@
+{"name":"sica-movil","version":"2.0.0","description":"SICA: asistencia con huella digital desde el celular (WebAuthn)","main":"server.js","scripts":{"start":"node server.js"},"dependencies":{"@simplewebauthn/server":"^14.2.0","bcryptjs":"^2.4.3","better-sqlite3":"*","express":"^4.21.0"}}
